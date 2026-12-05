@@ -1,0 +1,15 @@
+# Compiled binaries
+sms
+sms.exe
+*.o
+*.out
+*.exe
+
+# Runtime data file
+students.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
